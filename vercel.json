@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/api-av1/:path*",
+      "destination": "https://animeav1.com/:path*"
+    },
+    {
       "source": "/api-jkanime/:path*",
       "destination": "https://jkanime.net/:path*"
     },

@@ -1,4 +1,10 @@
 [[redirects]]
+  from = "/api-av1/*"
+  to = "https://animeav1.com/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
   from = "/api-jkanime/*"
   to = "https://animeverso-proxy.perd15249.workers.dev/:splat"
   status = 200

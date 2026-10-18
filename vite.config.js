@@ -8,6 +8,15 @@ export default defineConfig({
   server: {
     port: 3000,
     proxy: {
+      '/api-av1': {
+        target: 'https://animeav1.com',
+        changeOrigin: true,
+        rewrite: (path) => path.replace(/^\/api-av1/, ''),
+        headers: {
+          'Origin': 'https://animeav1.com',
+          'Referer': 'https://animeav1.com/'
+        }
+      },
       '/api-jkanime': {
         target: 'https://jkanime.net',
         changeOrigin: true,
