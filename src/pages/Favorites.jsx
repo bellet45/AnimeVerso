@@ -15,7 +15,13 @@ export default function Favorites() {
   };
 
   const favsList = Array.isArray(favorites) ? favorites : [];
-  const histList = Array.isArray(history) ? history : [];
+  const rawHistList = Array.isArray(history) ? history : [];
+  const seenHistSlugs = new Set();
+  const histList = rawHistList.filter((item) => {
+    if (!item || !item.slug || seenHistSlugs.has(item.slug)) return false;
+    seenHistSlugs.add(item.slug);
+    return true;
+  });
 
   const watchingList = favsList.filter(x => x && x.listType === 'viendo');
   const pendingList = favsList.filter(x => x && (!x.listType || x.listType === 'pendiente'));

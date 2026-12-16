@@ -1,6 +1,6 @@
 import { initializeApp } from 'firebase/app';
 import { getAuth, GoogleAuthProvider, signInWithPopup, signOut as fbSignOut } from 'firebase/auth';
-import { getFirestore, doc, setDoc, getDoc } from 'firebase/firestore';
+import { getFirestore, doc, setDoc, getDoc, onSnapshot } from 'firebase/firestore';
 
 // 1. Firebase configuration using credentials provided by the user
 const firebaseConfig = {
@@ -58,24 +58,29 @@ export const logoutUser = async () => {
   }
 };
 
-// 4. Firestore Synchronization
+// 4. Firestore Synchronization (supports partial field updates so actions never overwrite unrelated arrays)
 export const saveUserData = async (uid, data) => {
-  if (!isFirebaseEnabled || !db) return;
+  if (!isFirebaseEnabled || !db || !uid || !data) return false;
   try {
     const userDocRef = doc(db, 'users', uid);
-    await setDoc(userDocRef, {
-      favorites: data.favorites || [],
-      history: data.history || [],
-      continueWatching: data.continueWatching || [],
+    const payload = {
       updatedAt: new Date().toISOString()
-    }, { merge: true });
+    };
+    if (Array.isArray(data.favorites)) payload.favorites = data.favorites;
+    if (Array.isArray(data.history)) payload.history = data.history;
+    if (Array.isArray(data.continueWatching)) payload.continueWatching = data.continueWatching;
+    if (Array.isArray(data.tombstones)) payload.tombstones = data.tombstones.slice(0, 500);
+
+    await setDoc(userDocRef, payload, { merge: true });
+    return true;
   } catch (error) {
     console.error("Error saving user data to Firestore:", error);
+    return false;
   }
 };
 
 export const getUserData = async (uid) => {
-  if (!isFirebaseEnabled || !db) return null;
+  if (!isFirebaseEnabled || !db || !uid) return null;
   try {
     const userDocRef = doc(db, 'users', uid);
     const docSnap = await getDoc(userDocRef);
@@ -87,6 +92,22 @@ export const getUserData = async (uid) => {
     console.error("Error reading user data from Firestore:", error);
     return null;
   }
+};
+
+export const subscribeToUserData = (uid, onData) => {
+  if (!isFirebaseEnabled || !db || !uid) return () => {};
+  const userDocRef = doc(db, 'users', uid);
+  return onSnapshot(
+    userDocRef,
+    (docSnap) => {
+      if (docSnap.exists()) {
+        onData(docSnap.data());
+      }
+    },
+    (error) => {
+      console.error("Error in Firestore real-time listener:", error);
+    }
+  );
 };
 
 export { auth, db, isFirebaseEnabled };
