@@ -1,13 +1,13 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "title": "Actualización AnimeVerso v1.4",
-  "changelog": "• Corrección en OCR para letras negras con contorno blanco sobre globos rojos u oscuros (evita lecturas distorsionadas)\n• Re-escaneo completo de globos coloreados/oscuros en alta nitidez\n• Filtro léxico anti-galimatías y limpieza automática de caché de traducciones previas",
-  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.4/AnimeVerso-v1.4-universal.apk",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "title": "Actualización AnimeVerso v1.5",
+  "changelog": "• Rescate automático OCR invertido para globos negros y texto blanco pequeño o estilo pincel/terror\n• Corrección de detección en letras blancas sólidas con huecos cerrados (O, R, A, D) y suavizado de trazos pincel\n• Deduplicación léxica para priorizar siempre lecturas válidas en inglés y limpieza automática de caché v5",
+  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.5/AnimeVerso-v1.5-universal.apk",
   "abiUrls": {
-    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.4/AnimeVerso-v1.4-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.4/AnimeVerso-v1.4-armeabi-v7a.apk",
-    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.4/AnimeVerso-v1.4-x86_64.apk"
+    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.5/AnimeVerso-v1.5-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.5/AnimeVerso-v1.5-armeabi-v7a.apk",
+    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.5/AnimeVerso-v1.5-x86_64.apk"
   },
   "mandatory": false,
   "minSupportedVersionCode": 1
