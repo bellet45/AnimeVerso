@@ -1,13 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "title": "Actualización AnimeVerso v1.5",
-  "changelog": "• Rescate automático OCR invertido para globos negros y texto blanco pequeño o estilo pincel/terror\n• Corrección de detección en letras blancas sólidas con huecos cerrados (O, R, A, D) y suavizado de trazos pincel\n• Deduplicación léxica para priorizar siempre lecturas válidas en inglés y limpieza automática de caché v5",
-  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.5/AnimeVerso-v1.5-universal.apk",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "title": "Actualización AnimeVerso v1.6",
+  "changelog": "• Separación topológica 2D para globos superpuestos o interrumpidos (ya no mezcla globos ni borra bordes curvos)\n• Protección anti-bloqueo HTTP 429 en Google Translate + respaldo neuronal online independiente (MyMemory) para evitar caer en traducciones literales offline\n• Reparación de texto parcialmente ocluido por bordes y limpieza automática de caché v6",
+  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.6/AnimeVerso-v1.6-universal.apk",
   "abiUrls": {
-    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.5/AnimeVerso-v1.5-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.5/AnimeVerso-v1.5-armeabi-v7a.apk",
-    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.5/AnimeVerso-v1.5-x86_64.apk"
+    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.6/AnimeVerso-v1.6-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.6/AnimeVerso-v1.6-armeabi-v7a.apk",
+    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.6/AnimeVerso-v1.6-x86_64.apk"
   },
   "mandatory": false,
   "minSupportedVersionCode": 1
