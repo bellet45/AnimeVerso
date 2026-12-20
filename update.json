@@ -1,0 +1,14 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "title": "Actualización AnimeVerso v1.2",
+  "changelog": "• Sistema de actualizaciones automáticas activo y verificado\n• Notificaciones en segundo plano cuando haya nueva versión\n• Descarga optimizada por arquitectura del teléfono",
+  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.2/AnimeVerso-v1.2-universal.apk",
+  "abiUrls": {
+    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.2/AnimeVerso-v1.2-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.2/AnimeVerso-v1.2-armeabi-v7a.apk",
+    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.2/AnimeVerso-v1.2-x86_64.apk"
+  },
+  "mandatory": false,
+  "minSupportedVersionCode": 1
+}
