@@ -1,13 +1,13 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "title": "Actualización AnimeVerso v1.6",
-  "changelog": "• Separación topológica 2D para globos superpuestos o interrumpidos (ya no mezcla globos ni borra bordes curvos)\n• Protección anti-bloqueo HTTP 429 en Google Translate + respaldo neuronal online independiente (MyMemory) para evitar caer en traducciones literales offline\n• Reparación de texto parcialmente ocluido por bordes y limpieza automática de caché v6",
-  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.6/AnimeVerso-v1.6-universal.apk",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "title": "Actualización AnimeVerso v1.7",
+  "changelog": "• Rescate automático de renglones omitidos arriba, en medio y abajo dentro de un mismo globo (fuentes manuscritas/temblorosas)\n• Re-escaneo multi-escala (2x con engrosado suave + 0.64x suavizado) activado por calidad léxica en globos blancos con trazos finos\n• Limpieza automática de caché v7 para retraducir capítulos previos",
+  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.7/AnimeVerso-v1.7-universal.apk",
   "abiUrls": {
-    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.6/AnimeVerso-v1.6-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.6/AnimeVerso-v1.6-armeabi-v7a.apk",
-    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.6/AnimeVerso-v1.6-x86_64.apk"
+    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.7/AnimeVerso-v1.7-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.7/AnimeVerso-v1.7-armeabi-v7a.apk",
+    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.7/AnimeVerso-v1.7-x86_64.apk"
   },
   "mandatory": false,
   "minSupportedVersionCode": 1
