@@ -1,13 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "title": "Actualización AnimeVerso v1.7",
-  "changelog": "• Rescate automático de renglones omitidos arriba, en medio y abajo dentro de un mismo globo (fuentes manuscritas/temblorosas)\n• Re-escaneo multi-escala (2x con engrosado suave + 0.64x suavizado) activado por calidad léxica en globos blancos con trazos finos\n• Limpieza automática de caché v7 para retraducir capítulos previos",
-  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.7/AnimeVerso-v1.7-universal.apk",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "title": "Actualización AnimeVerso v1.8",
+  "changelog": "• MundoDonghua reparado: extracción directa del servidor principal Dmpro HD (CloudFront 1080p/720p), control anti-503 y prioridad de enlaces rápidos en VidHide/StreamWish\n• Descarga de anime mucho más rápida en todos los módulos: 12 segmentos HLS en paralelo, 6 conexiones simultáneas para MP4 y corrección 403 en Zilla (AnimeAV1)\n• Indicador de velocidad de descarga en tiempo real (MB/s) y limpieza automática de cabeceras en segmentos HLS",
+  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.8/AnimeVerso-v1.8-universal.apk",
   "abiUrls": {
-    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.7/AnimeVerso-v1.7-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.7/AnimeVerso-v1.7-armeabi-v7a.apk",
-    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.7/AnimeVerso-v1.7-x86_64.apk"
+    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.8/AnimeVerso-v1.8-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.8/AnimeVerso-v1.8-armeabi-v7a.apk",
+    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.8/AnimeVerso-v1.8-x86_64.apk"
   },
   "mandatory": false,
   "minSupportedVersionCode": 1
