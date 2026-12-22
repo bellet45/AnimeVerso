@@ -1,13 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "title": "Actualización AnimeVerso v1.8",
-  "changelog": "• MundoDonghua reparado: extracción directa del servidor principal Dmpro HD (CloudFront 1080p/720p), control anti-503 y prioridad de enlaces rápidos en VidHide/StreamWish\n• Descarga de anime mucho más rápida en todos los módulos: 12 segmentos HLS en paralelo, 6 conexiones simultáneas para MP4 y corrección 403 en Zilla (AnimeAV1)\n• Indicador de velocidad de descarga en tiempo real (MB/s) y limpieza automática de cabeceras en segmentos HLS",
-  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.8/AnimeVerso-v1.8-universal.apk",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "title": "Actualización AnimeVerso v1.9",
+  "changelog": "• Módulo JKAnime reparado: extracción nativa corregida en Desu, Magi y Tengu (evitando falsos archivos .js) y verificación real de variantes y segmentos HLS\n• Prioridad inteligente de servidores y soporte nativo restaurado para Streamtape, Mixdrop, audios Sub/Latino y películas (/pelicula/)\n• Reproductor mejorado: limpieza al vuelo de segmentos HLS disfrazados con cabecera de imagen, conteo automático de episodios en emisión y WebView sin recargas",
+  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.9/AnimeVerso-v1.9-universal.apk",
   "abiUrls": {
-    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.8/AnimeVerso-v1.8-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.8/AnimeVerso-v1.8-armeabi-v7a.apk",
-    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.8/AnimeVerso-v1.8-x86_64.apk"
+    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.9/AnimeVerso-v1.9-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.9/AnimeVerso-v1.9-armeabi-v7a.apk",
+    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.9/AnimeVerso-v1.9-x86_64.apk"
   },
   "mandatory": false,
   "minSupportedVersionCode": 1
