@@ -1,13 +1,13 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "title": "Actualización AnimeVerso v1.12",
-  "changelog": "• Traductor EN→ES mejorado: OCR multi-escala para fuentes grandes tipo pincel/grito y reparación léxica de confusiones ópticas (ej. THOSE OF THE CULT, LISTEN! / YES, SIR!)\n• Traductor KO→ES mejorado: normalización de dialecto coreano (사투리), virgulillas vocales (~), puntos suspensivos (….), interjecciones (허억..!) y traducción neuronal independiente por bocadillo sin contaminación entre hablantes\n• Costuras de Webtoon sincronizadas: puente continuo para renglones latinos y Hangul partidos entre tiras consecutivas y renderizado atómico sin letras cortadas a la mitad\n• Mayor estabilidad anti-429: 4 pools neuronales independientes con ventana deslizante de precarga y limpieza automática de caché previa (v10)",
-  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.12/AnimeVerso-v1.12-universal.apk",
+  "versionCode": 14,
+  "versionName": "1.13",
+  "title": "Actualización AnimeVerso v1.13",
+  "changelog": "• MangaKatana corregido: carga de carátulas (cabeceras Referer/User-Agent y soporte lazy-src), filtros independientes y combinables de Formato (Manga, Manhwa, Manhua, Webtoon), Género, Ordenar por y Estado, además de control anti-ráfagas y manejo de páginas vacías\n• Naver Webtoon mejorado: búsqueda inteligente de títulos en inglés y español (resolución automática a Hangul vía AniList + alias + traducción con título bilingüe en resultados y detalles) y nueva sección de Categorías (géneros oficiales + Romance Fantasía, Regresión, Isekai, Cazadores, Prota OP, Sistema/Juego y Apocalipsis)\n• Catálogo y barra superior mejorados: selección visible del filtro activo por defecto, acceso a todos los grupos de filtros con scroll integrado y ajuste del título AnimeVerso en una sola línea",
+  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.13/AnimeVerso-v1.13-universal.apk",
   "abiUrls": {
-    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.12/AnimeVerso-v1.12-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.12/AnimeVerso-v1.12-armeabi-v7a.apk",
-    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.12/AnimeVerso-v1.12-x86_64.apk"
+    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.13/AnimeVerso-v1.13-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.13/AnimeVerso-v1.13-armeabi-v7a.apk",
+    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.13/AnimeVerso-v1.13-x86_64.apk"
   },
   "mandatory": false,
   "minSupportedVersionCode": 1
