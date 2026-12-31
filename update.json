@@ -1,13 +1,13 @@
 {
-  "versionCode": 15,
-  "versionName": "1.14",
-  "title": "Actualización AnimeVerso v1.14",
-  "changelog": "• Traducción sin salirse de los cuadros: detección de bordes internos reales (safeBox) en globos y cajas narrativas rectangulares, autoajuste tipográfico estricto anti-desborde y mejor unión de bocadillos cortados entre tiras de Webtoon\n• Filtro anti-ruido OCR mejorado: descarta circulitos de burbujas de pensamiento (O / 00, \\00 / bo / o6) y trazos del dibujo para que no tapen el arte\n• Traducción Coreano/Japonés/Chino → Español más coherente: normalización de contracciones coloquiales (-함다/-임다/-슴다), tartamudeos con jamo, frases truncadas, sujeto tácito en 3.ª persona y traducción contextual por lotes por página",
-  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.14/AnimeVerso-v1.14-universal.apk",
+  "versionCode": 16,
+  "versionName": "1.15",
+  "title": "Actualización AnimeVerso v1.15",
+  "changelog": "• Rescate completo de texto omitido en globos: detecta y cubre renglones cortos al final (ej. 있을 터.) y palabras laterales rescatadas (ej. 이런) sin dejar texto original expuesto\n• Cero traducciones duplicadas chocando en una misma caja: descarta cajas verticales fantasma, consolida clústeres del mismo bocadillo y evita solapamientos entre globos\n• Marcos de cajas narrativas intactos y cobertura de trazos caligráficos: recorta bordes negros tragados por OCR (sin borrar marcos ni inventar \"1.\") y cubre puntas descendentes grandes\n• Traducción coreana/CJK más natural: enlaza globos dobles (...뿐만 아니라), desambigua 자칫 y -(으)ㄹ 터., completa frases truncadas (...어떻게...) y desactiva MyMemory en CJK",
+  "apkUrl": "https://github.com/bellet45/AnimeVerso/releases/download/v1.15/AnimeVerso-v1.15-universal.apk",
   "abiUrls": {
-    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.14/AnimeVerso-v1.14-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.14/AnimeVerso-v1.14-armeabi-v7a.apk",
-    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.14/AnimeVerso-v1.14-x86_64.apk"
+    "arm64-v8a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.15/AnimeVerso-v1.15-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/bellet45/AnimeVerso/releases/download/v1.15/AnimeVerso-v1.15-armeabi-v7a.apk",
+    "x86_64": "https://github.com/bellet45/AnimeVerso/releases/download/v1.15/AnimeVerso-v1.15-x86_64.apk"
   },
   "mandatory": false,
   "minSupportedVersionCode": 1
